@@ -1,0 +1,11 @@
+{
+  "name": "Zeki TV",
+  "short_name": "Zeki TV",
+  "description": "Öffentliche Fernseh- und Radiosender, ohne Werbung",
+  "lang": "de",
+  "start_url": "welt.html",
+  "display": "standalone",
+  "background_color": "#10121B",
+  "theme_color": "#2D3189",
+  "icons": [{ "src": "welt-icon.png", "sizes": "512x512", "type": "image/png" }]
+}

@@ -1,0 +1,261 @@
+#EXTM3U
+#EXTINF:-1 group-title="Fernsehen ohne Werbung",3sat
+https://zdf-hls-18.akamaized.net/hls/live/2016501/dach/veryhigh/master.m3u8
+#EXTINF:-1 group-title="Fernsehen ohne Werbung",ARTE
+https://artesimulcast.akamaized.net/hls/live/2030993/artelive_de/index.m3u8
+#EXTINF:-1 group-title="Fernsehen ohne Werbung",KiKA
+https://kikageohls.akamaized.net/hls/live/2022693/livetvkika_de/master.m3u8
+#EXTINF:-1 group-title="Fernsehen ohne Werbung",phoenix
+https://zdf-hls-19.akamaized.net/hls/live/2016502/de/veryhigh/master.m3u8
+#EXTINF:-1 group-title="Fernsehen ohne Werbung",tagesschau24
+https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8
+#EXTINF:-1 group-title="Fernsehen ohne Werbung",info (bisher ZDFinfo)
+https://zdf-hls-17.akamaized.net/hls/live/2016500/de/veryhigh/master.m3u8
+#EXTINF:-1 group-title="Fernsehen ohne Werbung",neo (bisher ZDFneo)
+https://zdf-hls-16.akamaized.net/hls/live/2016499/de/veryhigh/master.m3u8
+#EXTINF:-1 group-title="Fernsehen ohne Werbung",Bundestag
+https://cldf-hlsgw.r53.cdn.tv1.eu/1000153copo/hk1.m3u8
+#EXTINF:-1 group-title="Fernsehen ohne Werbung",BR Fernsehen Nord
+https://mcdn.br.de/br/fs/bfs_nord/hls/de/master.m3u8
+#EXTINF:-1 group-title="Fernsehen ohne Werbung",BR Fernsehen Süd
+https://mcdn.br.de/br/fs/bfs_sued/hls/de/master.m3u8
+#EXTINF:-1 group-title="Fernsehen ohne Werbung",hr-fernsehen
+https://hrhlsde.akamaized.net/hls/live/2024526/hrhlsde/master.m3u8
+#EXTINF:-1 group-title="Fernsehen ohne Werbung",MDR Sachsen
+https://mdrtvsnhls.akamaized.net/hls/live/2016928/mdrtvsn/master.m3u8
+#EXTINF:-1 group-title="Fernsehen ohne Werbung",MDR Sachsen-Anhalt
+https://mdrtvsahls.akamaized.net/hls/live/2016879/mdrtvsa/master.m3u8
+#EXTINF:-1 group-title="Fernsehen ohne Werbung",MDR Thüringen
+https://mdrtvthhls.akamaized.net/hls/live/2016880/mdrtvth/master.m3u8
+#EXTINF:-1 group-title="Fernsehen ohne Werbung",NDR Hamburg
+https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_hh/master.m3u8
+#EXTINF:-1 group-title="Fernsehen ohne Werbung",NDR Mecklenburg-Vorpommern
+https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_mv/master.m3u8
+#EXTINF:-1 group-title="Fernsehen ohne Werbung",NDR Niedersachsen
+https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_nds/master.m3u8
+#EXTINF:-1 group-title="Fernsehen ohne Werbung",NDR Schleswig-Holstein
+https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_sh/master.m3u8
+#EXTINF:-1 group-title="Fernsehen ohne Werbung",Radio Bremen TV
+https://rbhlslive.akamaized.net/hls/live/2020435/rbfs/master.m3u8
+#EXTINF:-1 group-title="Fernsehen ohne Werbung",rbb Berlin
+https://rbb-hls-berlin.akamaized.net/hls/live/2017824/rbb_berlin/master.m3u8
+#EXTINF:-1 group-title="Fernsehen ohne Werbung",rbb Brandenburg
+https://rbb-hls-brandenburg.akamaized.net/hls/live/2017825/rbb_brandenburg/master.m3u8
+#EXTINF:-1 group-title="Fernsehen ohne Werbung",SR Fernsehen
+https://srfs.akamaized.net/hls/live/689649/srfsgeo/index.m3u8
+#EXTINF:-1 group-title="Fernsehen ohne Werbung",SWR Baden-Württemberg
+https://swrbwd-hls.akamaized.net/hls/live/2018672/swrbwd/master.m3u8
+#EXTINF:-1 group-title="Fernsehen ohne Werbung",SWR Rheinland-Pfalz
+https://swrrpd-hls.akamaized.net/hls/live/2018676/swrrpd/master.m3u8
+#EXTINF:-1 group-title="Fernsehen ohne Werbung",WDR Fernsehen
+https://wdrfs247.akamaized.net/hls/live/681509/wdr_msl4_fs247/index.m3u8
+#EXTINF:-1 group-title="Fernsehen ohne Werbung",TBMM TV
+https://meclistv-live.ercdn.net/meclistv/meclistv.m3u8
+#EXTINF:-1 group-title="Radio ohne Werbung",Deutschlandfunk
+https://st01.sslstream.dlf.de/dlf/01/128/mp3/stream.mp3
+#EXTINF:-1 group-title="Radio ohne Werbung",Deutschlandfunk Kultur
+https://st02.sslstream.dlf.de/dlf/02/128/mp3/stream.mp3
+#EXTINF:-1 group-title="Radio ohne Werbung",Deutschlandfunk Nova
+https://st03.sslstream.dlf.de/dlf/03/128/mp3/stream.mp3
+#EXTINF:-1 group-title="Radio ohne Werbung",Bayern 2
+https://dispatcher.rndfnk.com/br/br2/live/mp3/mid
+#EXTINF:-1 group-title="Radio ohne Werbung",BR-Klassik
+https://dispatcher.rndfnk.com/br/brklassik/live/mp3/high
+#EXTINF:-1 group-title="Radio ohne Werbung",Bremen Zwei
+https://icecast.radiobremen.de/rb/bremenzwei/live/mp3/128/stream.mp3
+#EXTINF:-1 group-title="Radio ohne Werbung",COSMO
+https://wdr-cosmo-live.icecastssl.wdr.de/wdr/cosmo/live/mp3/128/stream.mp3
+#EXTINF:-1 group-title="Radio ohne Werbung",Die Maus
+https://wdr-diemaus-live.icecastssl.wdr.de/wdr/diemaus/live/mp3/128/stream.mp3
+#EXTINF:-1 group-title="Radio ohne Werbung",hr2-kultur
+https://dispatcher.rndfnk.com/hr/hr2/live/mp3/high
+#EXTINF:-1 group-title="Radio ohne Werbung",MDR KULTUR
+https://radio-hls.mdr.de/hls/live/2112903/mdr-284310-0-hls/index.m3u8
+#EXTINF:-1 group-title="Radio ohne Werbung",N-JOY
+https://icecast.ndr.de/ndr/njoy/live/mp3/128/stream.mp3
+#EXTINF:-1 group-title="Radio ohne Werbung",NDR 1 Niedersachsen
+https://icecast.ndr.de/ndr/ndr1niedersachsen/hannover/mp3/128/stream.mp3
+#EXTINF:-1 group-title="Radio ohne Werbung",NDR 1 Radio MV
+https://icecast.ndr.de/ndr/ndr1radiomv/schwerin/mp3/128/stream.mp3
+#EXTINF:-1 group-title="Radio ohne Werbung",NDR 1 Welle Nord
+https://icecast.ndr.de/ndr/ndr1wellenord/kiel/mp3/128/stream.mp3
+#EXTINF:-1 group-title="Radio ohne Werbung",NDR 90,3
+https://icecast.ndr.de/ndr/ndr903/hamburg/mp3/128/stream.mp3
+#EXTINF:-1 group-title="Radio ohne Werbung",NDR Info
+https://icecast.ndr.de/ndr/ndrinfo/hamburg/mp3/128/stream.mp3
+#EXTINF:-1 group-title="Radio ohne Werbung",NDR Kultur
+https://icecast.ndr.de/ndr/ndrkultur/live/mp3/128/stream.mp3
+#EXTINF:-1 group-title="Radio ohne Werbung",radio3
+https://dispatcher.rndfnk.com/rbb/rbbkultur/live/mp3/mid
+#EXTINF:-1 group-title="Radio ohne Werbung",SR kultur
+https://liveradio.sr.de/sr/sr2/mp3/256/stream.mp3
+#EXTINF:-1 group-title="Radio ohne Werbung",SWR Kultur
+https://liveradio.swr.de/sw282p3/swr2/play.mp3
+#EXTINF:-1 group-title="Radio ohne Werbung",WDR 3
+https://wdr-wdr3-live.icecastssl.wdr.de/wdr/wdr3/live/mp3/256/stream.mp3
+#EXTINF:-1 group-title="Radio ohne Werbung",WDR 5
+https://wdr-wdr5-live.icecastssl.wdr.de/wdr/wdr5/live/mp3/128/stream.mp3
+#EXTINF:-1 group-title="Radio ohne Werbung",Ö1
+https://orf-live.ors-shoutcast.at/oe1-q1a
+#EXTINF:-1 group-title="Radio ohne Werbung",Radio SRF 1
+https://stream.srg-ssr.ch/srgssr/srf1/mp3/128
+#EXTINF:-1 group-title="Radio ohne Werbung",Radio SRF 2 Kultur
+https://stream.srg-ssr.ch/srgssr/srf2/mp3/128
+#EXTINF:-1 group-title="Radio ohne Werbung",Radio SRF 3
+https://stream.srg-ssr.ch/srgssr/srf3/mp3/128
+#EXTINF:-1 group-title="Radio ohne Werbung",Radio SRF 4 News
+https://stream.srg-ssr.ch/srgssr/srf4news/mp3/128
+#EXTINF:-1 group-title="Radio ohne Werbung",Radio Swiss Classic
+https://stream.srg-ssr.ch/srgssr/rsc_de/mp3/128
+#EXTINF:-1 group-title="Radio ohne Werbung",Radio Swiss Jazz
+https://stream.srg-ssr.ch/srgssr/rsj/mp3/128
+#EXTINF:-1 group-title="Radio ohne Werbung",Diyanet Kur'an Radyo
+https://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3c14192aa92.smil/playlist.m3u8
+#EXTINF:-1 group-title="Radio ohne Werbung",Diyanet Radyo
+https://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3c1171d7d2a.smil/playlist.m3u8
+#EXTINF:-1 group-title="Radio ohne Werbung",Diyanet Risalet Radyo
+https://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3c1520b2626.smil/playlist.m3u8
+#EXTINF:-1 group-title="Fernsehen mit Werbung",Das Erste
+https://daserste-live.ard-mcdn.de/daserste/live/hls/de/master.m3u8
+#EXTINF:-1 group-title="Fernsehen mit Werbung",ZDF
+https://zdf-hls-15.akamaized.net/hls/live/2016498/de/veryhigh/master.m3u8
+#EXTINF:-1 group-title="Fernsehen mit Werbung",ORF 1
+https://orf1.mdn.ors.at/orf/orf1/qxa/manifest.m3u8
+#EXTINF:-1 group-title="Fernsehen mit Werbung",ORF 2
+https://orf2.mdn.ors.at/orf/orf2/qxa/manifest.m3u8
+#EXTINF:-1 group-title="Fernsehen mit Werbung",ORF III
+https://orf3.mdn.ors.at/orf/orf3/qxa/manifest.m3u8
+#EXTINF:-1 group-title="Fernsehen mit Werbung",TRT 1
+https://tv-trt1.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 group-title="Fernsehen mit Werbung",TRT 2
+https://tv-trt2.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 group-title="Fernsehen mit Werbung",TRT Haber
+https://tv-trthaber.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 group-title="Fernsehen mit Werbung",TRT Spor
+https://tv-trtspor1.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 group-title="Fernsehen mit Werbung",TRT Spor Yıldız
+https://tv-trtspor2.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 group-title="Fernsehen mit Werbung",TRT Belgesel
+https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 group-title="Fernsehen mit Werbung",TRT Çocuk
+https://tv-trtcocuk.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 group-title="Fernsehen mit Werbung",TRT Diyanet Çocuk
+https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 group-title="Fernsehen mit Werbung",TRT Genç
+https://tv-trtgenc.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 group-title="Fernsehen mit Werbung",TRT Müzik
+https://tv-trtmuzik.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 group-title="Fernsehen mit Werbung",TRT Türk
+https://tv-trtturk.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 group-title="Fernsehen mit Werbung",TRT Avaz
+https://tv-trtavaz.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 group-title="Fernsehen mit Werbung",TRT Kurdî
+https://tv-trtkurdi.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 group-title="Fernsehen mit Werbung",TRT World
+https://tv-trtworld.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 group-title="Fernsehen mit Werbung",TRT Arabi
+https://tv-trtarabi.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 group-title="Fernsehen mit Werbung",Diyanet TV
+https://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3bf95a47e07.smil/playlist.m3u8
+#EXTINF:-1 group-title="Fernsehen mit Werbung",DW English
+https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8
+#EXTINF:-1 group-title="Fernsehen mit Werbung",DW Arabia
+https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/master.m3u8
+#EXTINF:-1 group-title="Fernsehen mit Werbung",DW Español
+https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/master.m3u8
+#EXTINF:-1 group-title="Fernsehen mit Werbung",France 24 Français
+https://live.france24.com/hls/live/2037179-b/F24_FR_HI_HLS/master_5000.m3u8
+#EXTINF:-1 group-title="Fernsehen mit Werbung",France 24 English
+https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_5000.m3u8
+#EXTINF:-1 group-title="Fernsehen mit Werbung",France 24 Arabic
+https://live.france24.com/hls/live/2037222-b/F24_AR_HI_HLS/master_5000.m3u8
+#EXTINF:-1 group-title="Fernsehen mit Werbung",Al Jazeera English
+https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
+#EXTINF:-1 group-title="Fernsehen mit Werbung",Al Jazeera Arabic
+https://live-hls-apps-aja-fa.getaj.net/AJA/01.m3u8
+#EXTINF:-1 group-title="Radio mit Werbung",1LIVE
+https://wdr-1live-live.icecastssl.wdr.de/wdr/1live/live/mp3/128/stream.mp3
+#EXTINF:-1 group-title="Radio mit Werbung",WDR 2
+https://wdr-wdr2-rheinland.icecastssl.wdr.de/wdr/wdr2/rheinland/mp3/128/stream.mp3
+#EXTINF:-1 group-title="Radio mit Werbung",Bayern 1
+https://dispatcher.rndfnk.com/br/br1/obb/mp3/mid
+#EXTINF:-1 group-title="Radio mit Werbung",Bayern 3
+https://dispatcher.rndfnk.com/br/br3/live/mp3/mid
+#EXTINF:-1 group-title="Radio mit Werbung",BR24
+https://dispatcher.rndfnk.com/br/br24/live/mp3/mid
+#EXTINF:-1 group-title="Radio mit Werbung",SWR1 Baden-Württemberg
+https://liveradio.swr.de/sw282p3/swr1bw/play.mp3
+#EXTINF:-1 group-title="Radio mit Werbung",SWR1 Rheinland-Pfalz
+https://liveradio.swr.de/sw282p3/swr1rp/play.mp3
+#EXTINF:-1 group-title="Radio mit Werbung",SWR3
+https://liveradio.swr.de/sw282p3/swr3/play.mp3
+#EXTINF:-1 group-title="Radio mit Werbung",SWR4
+https://liveradio.swr.de/sw282p3/swr4bw/play.mp3
+#EXTINF:-1 group-title="Radio mit Werbung",SWR Aktuell
+https://liveradio.swr.de/sw282p3/swraktuell/play.mp3
+#EXTINF:-1 group-title="Radio mit Werbung",DASDING
+https://liveradio.swr.de/sw282p3/dasding/play.mp3
+#EXTINF:-1 group-title="Radio mit Werbung",hr1
+https://dispatcher.rndfnk.com/hr/hr1/live/mp3/high
+#EXTINF:-1 group-title="Radio mit Werbung",hr3
+https://dispatcher.rndfnk.com/hr/hr3/live/mp3/high
+#EXTINF:-1 group-title="Radio mit Werbung",hr4
+https://dispatcher.rndfnk.com/hr/hr4/rheinmain/high
+#EXTINF:-1 group-title="Radio mit Werbung",YOU FM
+https://dispatcher.rndfnk.com/hr/youfm/live/mp3/high
+#EXTINF:-1 group-title="Radio mit Werbung",hr-iNFO
+https://dispatcher.rndfnk.com/hr/hrinfo/live/mp3/high
+#EXTINF:-1 group-title="Radio mit Werbung",NDR 2
+https://icecast.ndr.de/ndr/ndr2/niedersachsen/mp3/128/stream.mp3
+#EXTINF:-1 group-title="Radio mit Werbung",MDR JUMP
+https://radio-hls.mdr.de/hls/live/2112904/mdr-284320-0-hls/index.m3u8
+#EXTINF:-1 group-title="Radio mit Werbung",MDR AKTUELL
+https://radio-hls.mdr.de/hls/live/2112901/mdr-284340-0-hls/index.m3u8
+#EXTINF:-1 group-title="Radio mit Werbung",MDR SPUTNIK
+https://radio-hls.mdr.de/hls/live/2112905/mdr-284330-0-hls/index.m3u8
+#EXTINF:-1 group-title="Radio mit Werbung",MDR THÜRINGEN
+https://radio-hls.mdr.de/hls/live/2112898/mdr-284300-0-hls/index.m3u8
+#EXTINF:-1 group-title="Radio mit Werbung",MDR SACHSEN-ANHALT
+https://radio-hls.mdr.de/hls/live/2112893/mdr-284290-0-hls/index.m3u8
+#EXTINF:-1 group-title="Radio mit Werbung",MDR SACHSEN
+https://mdr-284280-1.sslcast.mdr.de/mdr/284280/1/mp3/high/stream.mp3
+#EXTINF:-1 group-title="Radio mit Werbung",radioeins
+https://dispatcher.rndfnk.com/rbb/radioeins/live/mp3/mid
+#EXTINF:-1 group-title="Radio mit Werbung",rbb 88.8
+https://dispatcher.rndfnk.com/rbb/rbb888/live/mp3/mid
+#EXTINF:-1 group-title="Radio mit Werbung",Antenne Brandenburg
+https://dispatcher.rndfnk.com/rbb/antennebrandenburg/live/mp3/mid
+#EXTINF:-1 group-title="Radio mit Werbung",Fritz
+https://dispatcher.rndfnk.com/rbb/fritz/live/mp3/mid
+#EXTINF:-1 group-title="Radio mit Werbung",rbb24 Inforadio
+https://dispatcher.rndfnk.com/rbb/inforadio/live/mp3/mid
+#EXTINF:-1 group-title="Radio mit Werbung",Bremen Eins
+https://icecast.radiobremen.de/rb/bremeneins/live/mp3/128/stream.mp3
+#EXTINF:-1 group-title="Radio mit Werbung",Bremen Vier
+https://icecast.radiobremen.de/rb/bremenvier/live/mp3/128/stream.mp3
+#EXTINF:-1 group-title="Radio mit Werbung",Bremen NEXT
+https://icecast.radiobremen.de/rb/bremennext/live/mp3/128/stream.mp3
+#EXTINF:-1 group-title="Radio mit Werbung",SR 1
+https://liveradio.sr.de/sr/sr1/mp3/128/stream.mp3
+#EXTINF:-1 group-title="Radio mit Werbung",SR 3
+https://liveradio.sr.de/sr/sr3/mp3/128/stream.mp3
+#EXTINF:-1 group-title="Radio mit Werbung",Hitradio Ö3
+https://orf-live.ors-shoutcast.at/oe3-q1a
+#EXTINF:-1 group-title="Radio mit Werbung",FM4
+https://orf-live.ors-shoutcast.at/fm4-q1a
+#EXTINF:-1 group-title="Radio mit Werbung",Radio Wien
+https://orf-live.ors-shoutcast.at/wie-q1a
+#EXTINF:-1 group-title="Radio mit Werbung",TRT Radyo 1
+https://rd-trtradyo1.medya.trt.com.tr/master_128.m3u8
+#EXTINF:-1 group-title="Radio mit Werbung",TRT FM
+https://rd-trtfm.medya.trt.com.tr/master_128.m3u8
+#EXTINF:-1 group-title="Radio mit Werbung",TRT Radyo 3
+https://rd-trtradyo3.medya.trt.com.tr/master_128.m3u8
+#EXTINF:-1 group-title="Radio mit Werbung",TRT Türkü
+https://rd-trtturku.medya.trt.com.tr/master_128.m3u8
+#EXTINF:-1 group-title="Radio mit Werbung",TRT Nağme
+https://rd-trtnagme.medya.trt.com.tr/master_128.m3u8
+#EXTINF:-1 group-title="Radio mit Werbung",TRT Memleketim FM
+https://radio-trtmemleketimfm.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 group-title="Radio mit Werbung",TRT Radyo Kurdî
+https://radio-trtradyo6.medya.trt.com.tr/master.m3u8
